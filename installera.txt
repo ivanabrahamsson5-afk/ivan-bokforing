@@ -1,8 +1,8 @@
-IVAN BOKFÖRING 0.2.0 – TESTVERSION
+IVAN BOKFÖRING 0.2.1 – TESTVERSION
 
-Ny navigering, vinst för bokförda resultatår, separat anteckningsblock, tre fakturamallar, frivillig introduktion och egen betalningspåminnelse. Befintliga utkast, färdigställda fakturor och låsta verifikationer behålls. Banköversikten undviker dubbelräknad IB vid årsskifte.
+På startsidan kan du skapa fakturor, lägga till kvitton och stämma av banken direkt. Tre tydligare fakturamallar och valfri FA-skatt finns under Inställningar → Fakturautseende. Nya fakturor följer ditt val. Färdigställda fakturor behåller sitt utseende. Fem bilder visar nyheterna första gången du öppnar programmet.
 
-Databasen uppgraderas till schema 33 efter verifierad automatisk säkerhetskopia. Äldre appar kan inte öppna den uppgraderade databasen. Behåll datamappen och ha ledigt diskutrymme.
+Databasen uppgraderas till schema 34 efter verifierad automatisk säkerhetskopia. Äldre appar kan inte öppna den uppgraderade databasen. Behåll datamappen och ha ledigt diskutrymme.
 
 Installationsanvisningar
 För Apple Silicon (M1 eller senare), macOS 13 eller senare.
