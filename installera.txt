@@ -1,8 +1,8 @@
-IVAN BOKFÖRING 0.2.2 – TESTVERSION
+IVAN BOKFÖRING 0.2.3 – TESTVERSION
 
-Årskoll samlar väntade fakturor, egna pengar, resultat per spelning och förklaringar till nummerluckor. Du kan också stämma av inventarier, se tydligare NE-underlag och välja momsförslag för musiker. Utlandsmoms beräknas separat och kräver manuell avstämning. Fem bilder visar nyheterna vid första starten.
+Bokslut varnar om en faktura riskerar att räknas två gånger och visar äldre konflikter för granskning. Du kan följa privata utlägg över år, förklara bankavvikelser och koppla inköp till inventarier. Under Rapporter finns en utskrivbar arbetskopia för förenklat årsbokslut. Kontrollera tidigare bokslutsposter innan du låser året. Inga gamla poster rättas automatiskt.
 
-Samma databasschema 34 som i 0.2.1. Säkerhetskopiera före versionsbyte och behåll datamappen. Kopiera anteckningarna separat.
+Samma databasschema 34 som i 0.2.2. Säkerhetskopiera före versionsbyte och behåll datamappen. Kopiera anteckningarna separat.
 
 Installationsanvisningar
 För Apple Silicon (M1 eller senare), macOS 13 eller senare.
