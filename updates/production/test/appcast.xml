@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Ivan Bokföring</title>
         <item>
-            <title>0.2.1</title>
-            <pubDate>Sat, 12 Dec 2026 21:03:49 +0100</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <title>0.2.2</title>
+            <pubDate>Sat, 26 Dec 2026 01:20:22 +0100</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/ivanabrahamsson5-afk/ivan-bokforing/releases/download/v0.2.1-test/Ivan-production-test-16.zip" length="41803558" type="application/octet-stream" sparkle:edSignature="a7pQ7bEdMb+DlY/wSy5nGbRL7Y51KNjV0qnExRJRja3GkVa/4Ni2bqcIBJcWoTtcZ+AL5bz3S0490+ZSD3rBCw=="></enclosure>
+            <enclosure url="https://github.com/ivanabrahamsson5-afk/ivan-bokforing/releases/download/v0.2.2-test/Ivan-production-test-17.zip" length="41824920" type="application/octet-stream" sparkle:edSignature="NMR2MVqoWFNNyfq8JyHloHy6HAJC7OSCD8g2I+NCvKC9IdBnXLddsoTBmma5eaIc99EF3j0gMcxBIGisw5ysAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VmKrys955gHzQjEYOI8Z7jNBy63xH3muSe93fCEAcQ1dvMelktxH2L7knSqFF6320z1p4jzE+94whkKFuyz4Dg==
+edSignature: 1W0SPriWpMjhCvsWyFEt2ZmdwJBTflpvOkIsCJR+21pzJe+P4SJhSPK+2928NvAyYTsv3qHqfh2mCFqsfOyvBg==
 length: 1161
 -->
